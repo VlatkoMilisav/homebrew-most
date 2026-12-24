@@ -1,6 +1,6 @@
 cask "most-mac" do
-  version "1.0.0,14"
-  sha256 "96416f545282b963ee7d119be74f27f005052c465fca6f1a84b3fd5ddcf4116f"
+  version "1.0.0,15"
+  sha256 "016745d553b6ac51e6d91425366eaf0dec0a4eddff5ba17f35dadd600eac573f"
 
   url "https://most-app-downloads.s3.eu-central-1.amazonaws.com/mac/Most-Mac-#{version.csv.first}-#{version.csv.second}.dmg",
       verified: "most-app-downloads.s3.eu-central-1.amazonaws.com/mac/"
